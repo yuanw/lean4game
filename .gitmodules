@@ -1,0 +1,24 @@
+[submodule "leangame"]
+	path = leangame
+	url = https://github.com/leanprover-community/lean4game.git
+[submodule "VerboseReintroductionToProofs"]
+	path = VerboseReintroductionToProofs
+	url = https://github.com/emilyriehl/VerboseReintroductionToProofs.git
+[submodule "robo"]
+	path = robo
+	url = https://github.com/hhu-adam/robo.git
+[submodule "nng4"]
+	path = nng4
+	url = https://github.com/leanprover-community/nng4.git
+[submodule "stg4"]
+	path = stg4
+	url = https://github.com/djvelleman/stg4.git
+[submodule "ReintroductionToProofs"]
+	path = ReintroductionToProofs
+	url = https://github.com/emilyriehl/ReintroductionToProofs.git
+[submodule "numbertheorygame"]
+	path = numbertheorygame
+	url = https://github.com/k88-b/numbertheorygame.git
+[submodule "lean-server-vector-calculus-game"]
+	path = lean-server-vector-calculus-game
+	url = https://github.com/andrewpringle/lean-server-vector-calculus-game.git

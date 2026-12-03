@@ -1,0 +1,10 @@
+{
+  "name": "lean4game-local",
+  "private": true,
+  "scripts": {
+    "start": "cd leangame && npm start",
+    "install:server": "cd leangame && npm install",
+    "build:games": "for g in VerboseReintroductionToProofs ReintroductionToProofs nng4 stg4 robo numbertheorygame lean-server-vector-calculus-game; do echo \"=== Building $g ===\" && (cd \"$g\" && lake build); done",
+    "gen:exercises": "python3 scripts/gen-exercises.py"
+  }
+}

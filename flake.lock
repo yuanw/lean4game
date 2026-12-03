@@ -1,0 +1,176 @@
+{
+  "nodes": {
+    "flake-parts": {
+      "inputs": {
+        "nixpkgs-lib": "nixpkgs-lib"
+      },
+      "locked": {
+        "lastModified": 1793576659,
+        "narHash": "sha256-V1h85lUaJBQoHFrB2vpXZOE0Ju1MYSnIpsehoVZYlDo=",
+        "owner": "hercules-ci",
+        "repo": "flake-parts",
+        "rev": "ea2630b7470978622c7689a1ff75d2b389175399",
+        "type": "github"
+      },
+      "original": {
+        "owner": "hercules-ci",
+        "repo": "flake-parts",
+        "type": "github"
+      }
+    },
+    "game-server": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1795736187,
+        "narHash": "sha256-Sbk6WwJmhkLS/J1AYL9GV2cz1N/VTiSudBpaAWuSxAo=",
+        "owner": "hhu-adam",
+        "repo": "GameServer",
+        "rev": "5a20d428de380aa233285ef465df3b37d909fd05",
+        "type": "github"
+      },
+      "original": {
+        "owner": "hhu-adam",
+        "ref": "v4.36.0",
+        "repo": "GameServer",
+        "type": "github"
+      }
+    },
+    "lean-flakes": {
+      "inputs": {
+        "flake-parts": "flake-parts",
+        "nixpkgs": "nixpkgs",
+        "repl": "repl"
+      },
+      "locked": {
+        "lastModified": 1795869359,
+        "narHash": "sha256-fyEI1OsXcxi2pvL5gxYEdlCyOW3h+iMDODiDV7AJQnU=",
+        "owner": "yuanw",
+        "repo": "lean-flakes",
+        "rev": "94e0398780d1ad00f9b1afc15d7e8bf950590f89",
+        "type": "github"
+      },
+      "original": {
+        "owner": "yuanw",
+        "repo": "lean-flakes",
+        "type": "github"
+      }
+    },
+    "lean-i18n": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1794933253,
+        "narHash": "sha256-eZqBXg2MDReXa9w5T7sxSd7O2KKJwIyl7X2XWeK9gXo=",
+        "owner": "hhu-adam",
+        "repo": "lean-i18n",
+        "rev": "b932dae1f0872da19f53594ddb922fead0d7b793",
+        "type": "github"
+      },
+      "original": {
+        "owner": "hhu-adam",
+        "ref": "v4.36.0",
+        "repo": "lean-i18n",
+        "type": "github"
+      }
+    },
+    "nixpkgs": {
+      "locked": {
+        "lastModified": 1795797366,
+        "narHash": "sha256-vaJ9/dxLbo+8MjtjSTgLlaa6u8gQRZZymbRjzn8nWHw=",
+        "owner": "alejo7797",
+        "repo": "nixpkgs",
+        "rev": "cf03d84939b4c5a963a71212ba2d09b3f10e3f0c",
+        "type": "github"
+      },
+      "original": {
+        "owner": "alejo7797",
+        "repo": "nixpkgs",
+        "rev": "cf03d84939b4c5a963a71212ba2d09b3f10e3f0c",
+        "type": "github"
+      }
+    },
+    "nixpkgs-lib": {
+      "locked": {
+        "lastModified": 1793504054,
+        "narHash": "sha256-ThkfL3D/FhCiZFc9+3BtxwuMmpuK+/bGtXCSo1+yVew=",
+        "owner": "nix-community",
+        "repo": "nixpkgs.lib",
+        "rev": "7851ba61fd862b277cb6a9cef37394bc18bb94e4",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nix-community",
+        "repo": "nixpkgs.lib",
+        "type": "github"
+      }
+    },
+    "repl": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1794857334,
+        "narHash": "sha256-i9oukp81M7KrTOm7auSPD+GkC2j7HgJXe3AaUq6yKcI=",
+        "owner": "leanprover-community",
+        "repo": "repl",
+        "rev": "1b9fdf8ab81e52ba8651207c07e405129de2ffbe",
+        "type": "github"
+      },
+      "original": {
+        "owner": "leanprover-community",
+        "ref": "v4.36.0",
+        "repo": "repl",
+        "type": "github"
+      }
+    },
+    "root": {
+      "inputs": {
+        "flake-parts": [
+          "lean-flakes",
+          "flake-parts"
+        ],
+        "game-server": "game-server",
+        "lean-flakes": "lean-flakes",
+        "lean-i18n": "lean-i18n",
+        "nixpkgs": [
+          "lean-flakes",
+          "nixpkgs"
+        ],
+        "verbose-lean4": "verbose-lean4",
+        "verbose-reintro": "verbose-reintro"
+      }
+    },
+    "verbose-lean4": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1796233466,
+        "narHash": "sha256-Ff60PkrkcAb0WIW+gMzxZ8Sr4TXEhEnv84gLUefEnsA=",
+        "owner": "emilyriehl",
+        "repo": "verbose-lean4",
+        "rev": "9001404e85b2363e98c79f98447e4762e3a118fe",
+        "type": "github"
+      },
+      "original": {
+        "owner": "emilyriehl",
+        "ref": "lean4game-v4.36",
+        "repo": "verbose-lean4",
+        "type": "github"
+      }
+    },
+    "verbose-reintro": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1796253970,
+        "narHash": "sha256-KH+/MtGTDNolEPBe5YF54jToIxAoYjrYKOzISTj0Gac=",
+        "owner": "emilyriehl",
+        "repo": "VerboseReintroductionToProofs",
+        "rev": "f2147dee31b151c68b98d41bcad3ba01c4ab04ac",
+        "type": "github"
+      },
+      "original": {
+        "owner": "emilyriehl",
+        "repo": "VerboseReintroductionToProofs",
+        "type": "github"
+      }
+    }
+  },
+  "root": "root",
+  "version": 7
+}
